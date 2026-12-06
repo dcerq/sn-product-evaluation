@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New Section" section_id="e7784784c345d310fff2df0d050131ec" sys_domain="global" table="x_2336406_produc_0_product" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>technical_specifications</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-04 17:02:13</sys_created_on>
+            <sys_id>3f788784c345d310fff2df0d05013197</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New Section" display_value="New Section" name="x_2336406_produc_0_product" sys_domain="global" view="Default view">e7784784c345d310fff2df0d050131ec</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-04 17:02:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New Section</caption>
+            <header>false</header>
+            <name>x_2336406_produc_0_product</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-04 17:02:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e7784784c345d310fff2df0d050131ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2336406_produc_0_product</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+            <sys_update_name>sys_ui_section_e7784784c345d310fff2df0d050131ec</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-04 17:02:12</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_ui_section_e7784784c345d310fff2df0d050131ec</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New Section" section_id="e7784784c345d310fff2df0d050131ec" sys_domain="global" table="x_2336406_produc_0_product" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>technical_specifications</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-04 17:02:13</sys_created_on><sys_id>3f788784c345d310fff2df0d05013197</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New Section" display_value="New Section" name="x_2336406_produc_0_product" sys_domain="global" view="Default view">e7784784c345d310fff2df0d050131ec</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-04 17:02:13</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New Section</caption><header>false</header><name>x_2336406_produc_0_product</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-04 17:02:12</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e7784784c345d310fff2df0d050131ec</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2336406_produc_0_product</sys_name><sys_overrides/><sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope><sys_update_name>sys_ui_section_e7784784c345d310fff2df0d050131ec</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-04 17:02:12</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1303059705</payload_hash>
+        <record_name>Product</record_name>
+        <reverted_from/>
+        <source>b983434cc305d310fff2df0d0501314c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 17:02:13</sys_created_on>
+        <sys_id>33788784c345d310fff2df0d0501319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a24201a3fa0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 17:02:13</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>f37887848a45d310b6b8b5f206ad1d9a</update_guid>
+        <update_guid_history>f37887848a45d310b6b8b5f206ad1d9a:1303059705</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 17:04:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>0030da7942f24dc08000fc92f2437001</sys_id>
+        <sys_metadata>e7784784c345d310fff2df0d050131ec</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Section</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_parent display_value="Product">2af4cfccc305d310fff2df0d05013108</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_scope_delete display_value="">1b184640e0794a48a9901b4eda02d240</sys_scope_delete>
+        <sys_update_name>sys_ui_section_e7784784c345d310fff2df0d050131ec</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_e7784784c345d310fff2df0d050131ec">33788784c345d310fff2df0d0501319b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 17:04:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

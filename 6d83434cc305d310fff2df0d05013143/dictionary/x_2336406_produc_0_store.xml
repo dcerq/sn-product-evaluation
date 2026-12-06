@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="665c13c8c3c5d310fff2df0d050131b0" extends="cmn_location" label="Store" max_length="40" name="x_2336406_produc_0_store" type="collection"/>
+</database>

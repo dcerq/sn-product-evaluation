@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-04 16:52:34</sys_created_on>
-            <sys_id>5e460b80c345d310fff2df0d05013188</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>category</sys_name>
             <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-12-04 16:52:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>56460b80c345d310fff2df0d05013188</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-04 16:52:34</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-12-04 16:52:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d6460b80c345d310fff2df0d0501318b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-04 16:52:34</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-12-04 16:52:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5e460b80c345d310fff2df0d0501318c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-04 16:52:34</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-12-04 16:52:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d2460b80c345d310fff2df0d0501318e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-04 16:52:34</sys_updated_on>
