@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="92ab6e15c34ddb10fff2df0d0501315c" sys_domain="global" table="x_2336406_produc_0_store" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:08:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1eab6e15c34ddb10fff2df0d05013161</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2336406_produc_0_store" name="x_2336406_produc_0_store" sys_domain="global" view="581d77431920131045651682326bda61">92ab6e15c34ddb10fff2df0d0501315c</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_2336406_produc_0_store" sys_domain="global" view="581d77431920131045651682326bda61">9aab2e15c34ddb10fff2df0d05013185</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:08:38</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:08:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>16ab6e15c34ddb10fff2df0d05013163</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2336406_produc_0_store" name="x_2336406_produc_0_store" sys_domain="global" view="581d77431920131045651682326bda61">92ab6e15c34ddb10fff2df0d0501315c</sys_ui_form>
+            <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336406_produc_0_store" sys_domain="global" view="581d77431920131045651682326bda61">16ab2e15c34ddb10fff2df0d05013187</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:08:38</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_2336406_produc_0_store</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:08:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>92ab6e15c34ddb10fff2df0d0501315c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2336406_produc_0_store</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+            <sys_update_name>sys_ui_form_sections_92ab6e15c34ddb10fff2df0d0501315c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:08:38</sys_updated_on>
+            <sys_user/>
+            <view display_value="Customer" name="customer">581d77431920131045651682326bda61</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

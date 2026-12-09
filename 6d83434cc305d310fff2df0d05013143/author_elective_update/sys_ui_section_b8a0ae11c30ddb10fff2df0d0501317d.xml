@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="x_2336406_produc_0_store" section_id="b8a0ae11c30ddb10fff2df0d0501317d" sys_domain="global" table="x_2336406_produc_0_store" version="3" view="Customer">
+        <sys_ui_section action="DELETE">
+            <caption>x_2336406_produc_0_store</caption>
+            <header>false</header>
+            <name>x_2336406_produc_0_store</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:20:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b8a0ae11c30ddb10fff2df0d0501317d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2336406_produc_0_store</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+            <sys_update_name>sys_ui_section_b8a0ae11c30ddb10fff2df0d0501317d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:20:28</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Customer" name="customer">581d77431920131045651682326bda61</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_ui_section_b8a0ae11c30ddb10fff2df0d0501317d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="x_2336406_produc_0_store" section_id="b8a0ae11c30ddb10fff2df0d0501317d" sys_domain="global" table="x_2336406_produc_0_store" version="3" view="Customer"><sys_ui_section action="INSERT_OR_UPDATE"><caption>x_2336406_produc_0_store</caption><header>false</header><name>x_2336406_produc_0_store</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 11:20:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b8a0ae11c30ddb10fff2df0d0501317d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2336406_produc_0_store</sys_name><sys_overrides/><sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope><sys_update_name>sys_ui_section_b8a0ae11c30ddb10fff2df0d0501317d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 11:20:28</sys_updated_on><sys_user/><title>false</title><view display_value="Customer" name="customer">581d77431920131045651682326bda61</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1476743654</payload_hash>
+        <record_name>Store</record_name>
+        <reverted_from/>
+        <source>ef4c6949c3895b10fff2df0d050131d4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:20:28</sys_created_on>
+        <sys_id>fca0ae11c30ddb10fff2df0d050131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2556233a90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:20:28</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>b0a0ae11590ddb10ab03d969a6b852b5</update_guid>
+        <update_guid_history>b0a0ae11590ddb10ab03d969a6b852b5:1476743654</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 12:07:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>9d5465b99fdf4eba9150ffdf46b3d361</sys_id>
+        <sys_metadata>b8a0ae11c30ddb10fff2df0d0501317d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2336406_produc_0_store</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_parent display_value="Store">665c13c8c3c5d310fff2df0d050131b0</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_scope_delete display_value="">1b184640e0794a48a9901b4eda02d240</sys_scope_delete>
+        <sys_update_name>sys_ui_section_b8a0ae11c30ddb10fff2df0d0501317d</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_b8a0ae11c30ddb10fff2df0d0501317d">fca0ae11c30ddb10fff2df0d050131b5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 12:07:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

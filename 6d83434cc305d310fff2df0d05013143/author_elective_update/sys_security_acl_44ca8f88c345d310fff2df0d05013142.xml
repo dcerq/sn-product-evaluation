@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_2336406_produc_0_evaluation</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 17:12:04</sys_created_on>
+        <sys_id>44ca8f88c345d310fff2df0d05013142</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2336406_produc_0_evaluation</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_security_acl_44ca8f88c345d310fff2df0d05013142</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 17:12:04</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_security_acl_44ca8f88c345d310fff2df0d05013142</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_2336406_produc_0_evaluation</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-04 17:12:04</sys_created_on><sys_id>44ca8f88c345d310fff2df0d05013142</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2336406_produc_0_evaluation</sys_name><sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope><sys_update_name>sys_security_acl_44ca8f88c345d310fff2df0d05013142</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-04 17:12:04</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>1941736734</payload_hash>
+        <record_name>x_2336406_produc_0_evaluation</record_name>
+        <reverted_from/>
+        <source>b983434cc305d310fff2df0d0501314c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 17:12:04</sys_created_on>
+        <sys_id>40ca8f88c345d310fff2df0d05013148</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2420aa8ba0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 17:12:04</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>00ca8f880945d310954521488f2f9a47</update_guid>
+        <update_guid_history>00ca8f880945d310954521488f2f9a47:1941736734</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 23:26:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>e364257e219f4094984e331acabe8b10</sys_id>
+        <sys_metadata>44ca8f88c345d310fff2df0d05013142</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2336406_produc_0_evaluation</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_parent display_value="x_2336406_produc_0_evaluation">f2ba0f88c345d310fff2df0d05013182</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_scope_delete display_value="">1b184640e0794a48a9901b4eda02d240</sys_scope_delete>
+        <sys_update_name>sys_security_acl_44ca8f88c345d310fff2df0d05013142</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_44ca8f88c345d310fff2df0d05013142">40ca8f88c345d310fff2df0d05013148</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 23:26:39</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
