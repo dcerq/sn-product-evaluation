@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2336406_produc_0.ProductEvaluationUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ProductEvaluationUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ProductEvaluationUtils = Class.create();
+ProductEvaluationUtils.prototype = {
+    initialize: function() {},
+
+    refQualProduct: function() {
+        var evaluatedProducts = []; // sacolas vazia de produtos já bloqueados
+        var availableProducts = []; // sacolas vazia de produtos liberados
+
+        var grEvaluation = new GlideRecord('x_2336406_produc_0_evaluation'); // a tabela é uma gaveta de avaliacoes
+        grEvaluation.addQuery('opened_by', gs.getUserID()); // aqui a query vai filtrar só as fichas onde o cliente sou eu agora 
+		grEvaluation.addQuery('state', '!=', '4'); // e status reprovados = 4
+        grEvaluation.query(); // Aqui run para o filtro rodar
+
+        while (grEvaluation.next()) {
+            evaluatedProducts.push(grEvaluation.getValue('product')); //aqui vou folher produto por produto e saber quais estao avaliados e vou jogar na sacola evaluatedproducts que é a de produtos avaliados e vao ficar bloqueados
+        }
+
+        // 2 - filtrar produtos nao avaliados e retornar a query
+        var grProduct = new GlideRecord("x_2336406_produc_0_product"); // Gaveta de produtos
+        if (evaluatedProducts.length > 0) {
+            grProduct.addQuery('sys_id', 'NOT IN', evaluatedProducts.join(','));
+        }
+        grProduct.query();
+
+        while (grProduct.next()) {
+            availableProducts.push(grProduct.getUniqueValue());
+            
+        }
+		return 'sys_idIN' + availableProducts.join(',');
+
+    },
+
+    type: 'ProductEvaluationUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 12:35:44</sys_created_on>
+        <sys_id>d16e4ad6c3499350fff2df0d0501319e</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>ProductEvaluationUtils</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_script_include_d16e4ad6c3499350fff2df0d0501319e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 01:22:47</sys_updated_on>
+    </sys_script_include>
+</record_update>
