@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Displays a green star icon next to the Reward field when the form loads and a reward value is populated.</description>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Show Icon when reward is not empty</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+    var reward = g_form.getValue("reward"); //pegar o valor do campo
+    if (reward) { //se o campo tiver preenchido, adicionar as decoracoes abaixo
+        g_form.addDecoration('reward', 'icon-star', 'Reward selected', 'color-green');
+    }
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 00:55:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1cd3d8a7c3451710fff2df0d05013161</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Show Icon when reward is not empty</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_script_client_1cd3d8a7c3451710fff2df0d05013161</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 00:59:27</sys_updated_on>
+        <table>x_2336406_produc_0_evaluation</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

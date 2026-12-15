@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">3e05df1bc38dd310fff2df0d05013158</canvas>
+        <component display_value="Pie">96abe7e38d8790718022c5630a92176c</component>
+        <component_props>{"showDataLabels":true,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"right","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":true,"showPercentageOfTotalInTooltip":true,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"asc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"filterConfigurations":"@state.parFilters","componentId":"g3dtpc4z","filterPerMetric":[],"sortBy":"name","configVersion":"23.0.0-ci-SNAPSHOT","colorConfig":{"type":"palette","palette":"4a669951d7100200b96d45a3ce6103ce"},"headerTitle":"Evaluations per rate","dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Evaluation","sourceType":"table","tableOrViewName":"x_2336406_produc_0_evaluation","filterQuery":"productISNOTEMPTY","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzMzY0MDZfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTcyNzM1ODE2NjQ=","dataCategories":["trend","group","simple"]}],"metrics":[{"dataSource":"dGFibGV4XzIzMzY0MDZfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTcyNzM1ODE2NjQ=","id":"ZEdGaWJHVjRYekl6TXpZME1EWmZjSEp2WkhWalh6QmZaWFpoYkhWaGRHbHZiakUzT1RjeU56TTFPREUyTmpRPTE3OTcyNzM1ODMzMDU=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary","label":"Número de registros"}],"headerColor":{"themeVariable":"--now-color_alert--positive-2","value":"#33830b"},"titleColor":{"themeVariable":"--now-color_text--primary-actionable","value":"#ffffff"},"description":"Number of evaluations per rate","chartInteractionAction":"goToData","groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzMzY0MDZfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTcyNzM1ODE2NjQ=","groupByField":"rate","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":5,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":true,"disableRanges":false}],"rangesConfig":{}}</component_props>
+        <h>17</h>
+        <name>Evaluations per rate</name>
+        <required_translations>[{"message":"Evaluation","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"},{"message":"Evaluations per rate","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"},{"message":"Number of evaluations per rate","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"},{"message":"Número de registros","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"},{"message":"No data available.","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"},{"message":"There are no scores available for the selected criteria. Contact your admin for more info.","comment":"","code":"PAR_DASHBOARD.3e05df1bc38dd310fff2df0d05013158.e745135bc38dd310fff2df0d050131ba"}]</required_translations>
+        <stored_component display_value="Evaluations per rate">04815b53c38dd310fff2df0d0501316f</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 20:18:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e745135bc38dd310fff2df0d050131ba</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Evaluations per rate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>par_dashboard_widget_e745135bc38dd310fff2df0d050131ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 20:21:10</sys_updated_on>
+        <visualization/>
+        <w>17</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

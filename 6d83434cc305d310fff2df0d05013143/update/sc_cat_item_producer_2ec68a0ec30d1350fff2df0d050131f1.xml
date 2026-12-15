@@ -14,7 +14,9 @@
         <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
         <delivery_plan_script/>
         <delivery_time>1970-01-03 00:00:00</delivery_time>
-        <description><![CDATA[<p>Tell us about your experience with our products! Fill out the form below with your rating and comments so we can keep improving — and you might even earn a reward. </p>]]></description>
+        <description><![CDATA[<div style="background: #f4f8f5; border-left: 4px solid #2e7d32; padding: 12px 16px; border-radius: 4px; margin-bottom: 12px;"><strong>How it works:</strong>
+<ul style="margin: 6px 0 0 18px; padding: 0;"><li>Select a product you haven&#39;t evaluated yet.</li><li>Rate it and share your honest feedback.</li><li>Once approved, choose your reward: <strong>Gift Card</strong> or <strong>Credit Card Points</strong>.</li></ul>
+</div>]]></description>
         <display_price_property>non_zero</display_price_property>
         <entitlement_script/>
         <flow_designer_flow/>
@@ -33,7 +35,7 @@
         <mobile_picture_type>use_desktop_picture</mobile_picture_type>
         <model/>
         <name>Product Evaluation</name>
-        <no_attachment_v2>false</no_attachment_v2>
+        <no_attachment_v2>true</no_attachment_v2>
         <no_cart>false</no_cart>
         <no_cart_v2>false</no_cart_v2>
         <no_delivery_time_v2>false</no_delivery_time_v2>
@@ -42,7 +44,7 @@
         <no_proceed_checkout>false</no_proceed_checkout>
         <no_quantity>false</no_quantity>
         <no_quantity_v2>false</no_quantity_v2>
-        <no_save_as_draft>false</no_save_as_draft>
+        <no_save_as_draft>true</no_save_as_draft>
         <no_search>false</no_search>
         <no_wishlist_v2>false</no_wishlist_v2>
         <omit_price>false</omit_price>
@@ -83,7 +85,7 @@
 * Use `producer.var1` to access variables
 */]]></script>
         <secondary_owners/>
-        <short_description>Share your feedback and rate a product you purchased</short_description>
+        <short_description>Share your experience with a Compre S.A. product and unlock exclusive rewards.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
         <state>published</state>
@@ -91,14 +93,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-10 17:37:43</sys_created_on>
         <sys_id>2ec68a0ec30d1350fff2df0d050131f1</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>20</sys_mod_count>
         <sys_name>Product Evaluation</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
         <sys_update_name>sc_cat_item_producer_2ec68a0ec30d1350fff2df0d050131f1</sys_update_name>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-13 01:21:39</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 01:28:02</sys_updated_on>
         <table_name>x_2336406_produc_0_evaluation</table_name>
         <taxonomy_topic/>
         <template/>
@@ -106,7 +108,7 @@
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>16</version>
+        <version>20</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
