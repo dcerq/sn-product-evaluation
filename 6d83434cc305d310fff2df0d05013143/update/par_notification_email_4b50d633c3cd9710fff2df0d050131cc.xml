@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_notification_email">
+    <par_notification_email action="INSERT_OR_UPDATE">
+        <message><![CDATA[<p>Hello Customer Care team,</p>
+<p>Please find attached the daily report containing all Product Evaluations created today.</p>
+<p>This report is sent automatically every day at 19:00 to support continuous tracking of the evaluation process.</p>
+<p>Best regards,<br />Product Evaluation System - Lojas Compre S.A.</p>]]></message>
+        <recipients/>
+        <subject>Daily Report - Today's Product Evaluations</subject>
+        <sys_class_name>par_notification_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 04:34:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>4b50d633c3cd9710fff2df0d050131cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>par_notification_email_4b50d633c3cd9710fff2df0d050131cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 04:34:10</sys_updated_on>
+    </par_notification_email>
+</record_update>

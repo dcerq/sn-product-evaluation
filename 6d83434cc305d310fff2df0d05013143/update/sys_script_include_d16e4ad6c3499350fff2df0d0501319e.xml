@@ -14,31 +14,49 @@ ProductEvaluationUtils.prototype = {
     initialize: function() {},
 
     refQualProduct: function() {
-        var evaluatedProducts = []; // sacolas vazia de produtos já bloqueados
-        var availableProducts = []; // sacolas vazia de produtos liberados
+        var evaluatedProducts = [];
+        var availableProducts = [];
+        var evaluationCount = {};
 
-        var grEvaluation = new GlideRecord('x_2336406_produc_0_evaluation'); // a tabela é uma gaveta de avaliacoes
-        grEvaluation.addQuery('opened_by', gs.getUserID()); // aqui a query vai filtrar só as fichas onde o cliente sou eu agora 
-		grEvaluation.addQuery('state', '!=', '4'); // e status reprovados = 4
-        grEvaluation.query(); // Aqui run para o filtro rodar
+        // 1. Avaliacoes do usuario logado (exceto Reproved)
+        var grEvaluation = new GlideRecord('x_2336406_produc_0_evaluation');
+        grEvaluation.addQuery('opened_by', gs.getUserID());
+        grEvaluation.addQuery('state', '!=', '4');
+        grEvaluation.query();
 
         while (grEvaluation.next()) {
-            evaluatedProducts.push(grEvaluation.getValue('product')); //aqui vou folher produto por produto e saber quais estao avaliados e vou jogar na sacola evaluatedproducts que é a de produtos avaliados e vao ficar bloqueados
+            evaluatedProducts.push(grEvaluation.getValue('product'));
         }
 
-        // 2 - filtrar produtos nao avaliados e retornar a query
-        var grProduct = new GlideRecord("x_2336406_produc_0_product"); // Gaveta de produtos
+        // 2. Conta o total de avaliacoes por produto no banco (todos os usuarios)
+        var gaEvaluation = new GlideAggregate('x_2336406_produc_0_evaluation');
+        gaEvaluation.groupBy('product');
+        gaEvaluation.addAggregate('COUNT');
+        gaEvaluation.query();
+
+        while (gaEvaluation.next()) {
+            var prodId = gaEvaluation.getValue('product');
+            var count = parseInt(gaEvaluation.getAggregate('COUNT'), 10);
+            evaluationCount[prodId] = count;
+        }
+
+        // 3. Produtos que o usuario ainda nao avaliou
+        var grProduct = new GlideRecord('x_2336406_produc_0_product');
         if (evaluatedProducts.length > 0) {
             grProduct.addQuery('sys_id', 'NOT IN', evaluatedProducts.join(','));
         }
         grProduct.query();
 
+        // 4. So libera se o produto tiver MENOS que 5 avaliacoes no total
         while (grProduct.next()) {
-            availableProducts.push(grProduct.getUniqueValue());
-            
+            var currentProduct = grProduct.getUniqueValue();
+            var currentCount = evaluationCount[currentProduct] || 0;
+            if (currentCount < 5) {
+                availableProducts.push(currentProduct);
+            }
         }
-		return 'sys_idIN' + availableProducts.join(',');
 
+        return 'sys_idIN' + availableProducts.join(',');
     },
 
     type: 'ProductEvaluationUtils'
@@ -47,13 +65,13 @@ ProductEvaluationUtils.prototype = {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 12:35:44</sys_created_on>
         <sys_id>d16e4ad6c3499350fff2df0d0501319e</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>ProductEvaluationUtils</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
         <sys_update_name>sys_script_include_d16e4ad6c3499350fff2df0d0501319e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-13 01:22:47</sys_updated_on>
+        <sys_updated_on>2026-12-16 04:39:00</sys_updated_on>
     </sys_script_include>
 </record_update>

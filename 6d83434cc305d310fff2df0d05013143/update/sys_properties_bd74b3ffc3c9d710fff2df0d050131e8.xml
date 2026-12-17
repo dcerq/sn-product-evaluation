@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Wait time in seconds between retry attempts for the ViaCEP integration.</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_2336406_produc_0.via_cep_retry_timeout</name>
+        <read_roles/>
+        <suffix>x_2336406_produc_0.via_cep_retry_timeout</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 11:51:33</sys_created_on>
+        <sys_id>bd74b3ffc3c9d710fff2df0d050131e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2336406_produc_0.via_cep_retry_timeout</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_properties_bd74b3ffc3c9d710fff2df0d050131e8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 11:51:33</sys_updated_on>
+        <type>integer</type>
+        <value>120</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=bd74b3ffc3c9d710fff2df0d050131e8"/>
+</record_update>
