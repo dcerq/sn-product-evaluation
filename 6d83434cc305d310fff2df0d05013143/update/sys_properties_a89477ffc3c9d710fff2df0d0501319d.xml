@@ -11,16 +11,16 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-16 11:51:59</sys_created_on>
         <sys_id>a89477ffc3c9d710fff2df0d0501319d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>x_2336406_produc_0.via_cep_endpoint</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
         <sys_update_name>sys_properties_a89477ffc3c9d710fff2df0d0501319d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-16 11:51:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 13:10:33</sys_updated_on>
         <type>string</type>
-        <value>https://viacep.com.br/ws/</value>
+        <value>https://opencep.com/v1/</value>
         <write_roles/>
     </sys_properties>
     <sys_translated_text action="delete_multiple" query="documentkey=a89477ffc3c9d710fff2df0d0501319d"/>

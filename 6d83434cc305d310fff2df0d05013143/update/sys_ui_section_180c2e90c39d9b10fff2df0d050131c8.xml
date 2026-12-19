@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_ui_section caption="Coordinates" section_id="96648540c3551b10fff2df0d05013149" sys_domain="global" table="x_2336406_produc_0_store" version="3" view="">
+    <sys_ui_section caption="Geocoding Integration" section_id="180c2e90c39d9b10fff2df0d050131c8" sys_domain="global" table="x_2336406_produc_0_store" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>longitude</element>
+            <element>geocoding_integration_status</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-16 17:44:34</sys_created_on>
-            <sys_id>814581c0c3551b10fff2df0d0501318e</sys_id>
+            <sys_created_on>2026-12-19 20:27:16</sys_created_on>
+            <sys_id>bd4785c5c359df10fff2df0d050131a2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">96648540c3551b10fff2df0d05013149</sys_ui_section>
+            <sys_ui_section caption="Geocoding Integration" display_value="Geocoding Integration" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">180c2e90c39d9b10fff2df0d050131c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-16 17:44:34</sys_updated_on>
+            <sys_updated_on>2026-12-19 20:27:16</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,50 +18,50 @@
             <element>.split</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-16 17:44:34</sys_created_on>
-            <sys_id>4d4581c0c3551b10fff2df0d0501318e</sys_id>
+            <sys_created_on>2026-12-19 20:27:16</sys_created_on>
+            <sys_id>794785c5c359df10fff2df0d050131a3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">96648540c3551b10fff2df0d05013149</sys_ui_section>
+            <sys_ui_section caption="Geocoding Integration" display_value="Geocoding Integration" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">180c2e90c39d9b10fff2df0d050131c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-16 17:44:34</sys_updated_on>
+            <sys_updated_on>2026-12-19 20:27:16</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>latitude</element>
+            <element>geocoding_integration_error_message</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-16 17:44:34</sys_created_on>
-            <sys_id>094581c0c3551b10fff2df0d0501318f</sys_id>
+            <sys_created_on>2026-12-19 20:27:16</sys_created_on>
+            <sys_id>354785c5c359df10fff2df0d050131a4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">96648540c3551b10fff2df0d05013149</sys_ui_section>
+            <sys_ui_section caption="Geocoding Integration" display_value="Geocoding Integration" name="x_2336406_produc_0_store" sys_domain="global" view="Default view">180c2e90c39d9b10fff2df0d050131c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-16 17:44:34</sys_updated_on>
+            <sys_updated_on>2026-12-19 20:27:16</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
-            <caption>Coordinates</caption>
+            <caption>Geocoding Integration</caption>
             <header>false</header>
             <name>x_2336406_produc_0_store</name>
             <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-16 17:40:49</sys_created_on>
+            <sys_created_on>2026-12-17 19:51:54</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>96648540c3551b10fff2df0d05013149</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_id>180c2e90c39d9b10fff2df0d050131c8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2336406_produc_0_store</sys_name>
             <sys_overrides/>
             <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
             <sys_policy/>
             <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
-            <sys_update_name>sys_ui_section_96648540c3551b10fff2df0d05013149</sys_update_name>
+            <sys_update_name>sys_ui_section_180c2e90c39d9b10fff2df0d050131c8</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-16 17:44:33</sys_updated_on>
+            <sys_updated_on>2026-12-17 19:51:54</sys_updated_on>
             <sys_user/>
             <title>false</title>
             <view display_value="Default view" name="NULL">Default view</view>

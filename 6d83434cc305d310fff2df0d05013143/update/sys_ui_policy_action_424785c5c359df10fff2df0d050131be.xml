@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>geocoding_integration_status</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-19 20:27:17</sys_created_on>
+        <sys_id>424785c5c359df10fff2df0d050131be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>geocoding_integration_status</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_ui_policy_action_424785c5c359df10fff2df0d050131be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-19 20:27:17</sys_updated_on>
+        <table>x_2336406_produc_0_store</table>
+        <ui_policy display_value="Make Geolocation Integration Status and Error Message read-only">c24785c5c359df10fff2df0d050131b5</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=424785c5c359df10fff2df0d050131be"/>
+</record_update>

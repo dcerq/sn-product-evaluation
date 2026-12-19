@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>viacep_integration_error_message</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 17:22:35</sys_created_on>
+        <sys_id>eaa90650c3999b10fff2df0d050131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>viacep_integration_error_message</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_update_name>sys_ui_policy_action_eaa90650c3999b10fff2df0d050131fb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 17:22:35</sys_updated_on>
+        <table>x_2336406_produc_0_store</table>
+        <ui_policy display_value="Integration Error Message Visible Only When Integration Fails">ae29c210c3999b10fff2df0d050131f2</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=eaa90650c3999b10fff2df0d050131fb"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</application>
+        <file_path/>
+        <instance_id>11537b2bebb857d43a48f459bad0cd98</instance_id>
+        <instance_name>dev504100</instance_name>
+        <name>sys_ui_policy_action_eaa90650c3999b10fff2df0d050131fb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>viacep_integration_error_message</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 17:22:35</sys_created_on><sys_id>eaa90650c3999b10fff2df0d050131fb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>viacep_integration_error_message</sys_name><sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope><sys_update_name>sys_ui_policy_action_eaa90650c3999b10fff2df0d050131fb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 17:22:35</sys_updated_on><table>x_2336406_produc_0_store</table><ui_policy display_value="Integration Error Message Visible Only When Integration Fails">ae29c210c3999b10fff2df0d050131f2</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=eaa90650c3999b10fff2df0d050131fb"/></record_update>]]></payload>
+        <payload_hash>-1876104700</payload_hash>
+        <record_name>viacep_integration_error_message</record_name>
+        <reverted_from/>
+        <source>ef4c6949c3895b10fff2df0d050131d4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 17:22:35</sys_created_on>
+        <sys_id>49d94a50c3999b10fff2df0d05013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a28506f6f90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 17:22:35</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>89d90e106f999b10e5ebbe296fe416a8</update_guid>
+        <update_guid_history>89d90e106f999b10e5ebbe296fe416a8:-1876104700</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 17:38:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>078950de8bf6429ca32c2c46ec7ff5f9</sys_id>
+        <sys_metadata>eaa90650c3999b10fff2df0d050131fb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>viacep_integration_error_message</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336406_produc_0">6d83434cc305d310fff2df0d05013143</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">6d83434cc305d310fff2df0d05013143</sys_scope>
+        <sys_scope_delete display_value="">1b184640e0794a48a9901b4eda02d240</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_eaa90650c3999b10fff2df0d050131fb</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_eaa90650c3999b10fff2df0d050131fb">49d94a50c3999b10fff2df0d05013132</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 17:38:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
